@@ -22,18 +22,24 @@ Fuera de horario armo herramientas y experimentos propios: agentes de código, t
 
 ## Proyectos
 
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| [**relevo**](https://github.com/CrisAcalo/relevo) | CLI para delegar y auditar agentes en `git worktree` aislados | `Node.js` · `0 deps` |
-| [**CrisV2**](https://github.com/CrisAcalo/CrisV2) | Segunda versión de mi portafolio | `Next.js` · `Prisma` |
-| [**BlogCris**](https://github.com/CrisAcalo/Nuxt_Practice) | Blog con rutas de servidor y pruebas E2E | `Nuxt 4` · `Playwright` |
-| [**FrutiAventura**](https://github.com/CrisAcalo/FrutiAventura) | SPA comercial con pruebas unitarias | `Vue 3` · `Vitest` |
+### Públicos
 
-**En laboratorio** *(privados)*
-- **Procedural // Studio** — Síntesis de audio y visuales 3D con osciladores puros (`Svelte 5`, `Web Audio`, `Canvas`).
-- **QuantTrading** — Bot cuantitativo 24/7 con auditoría multi-LLM (`FastAPI`, `Asyncio`, `CCXT`, `React 19`).
-- **ViralRadar + ViralCraft** — Radar en `Go` conectado a un pipeline de video (`Edge-TTS`, `Whisper CUDA`, `Remotion`, `FFmpeg NVENC`).
-- **Mori** — App para parejas con widgets nativos y pixel art (`Kotlin Multiplatform`, `Jetpack Glance`, `R2`, `Supabase`).
+| Proyecto | Qué es | Stack |
+| :--- | :--- | :--- |
+| [**relevo**](https://github.com/CrisAcalo/relevo) | CLI para delegar y auditar agentes en `git worktree` aislados con QA por mutaciones | `Node.js` · `0 deps` |
+| [**ExamenComplexivo**](https://github.com/CrisAcalo/ExamenComplexivo) | Gestión de estudiantes, tribunales, rúbricas, notas y actas PDF | `Laravel 9` · `MySQL` · `Docker` · `Gotenberg` |
+| [**AutomatedQAmetrics**](https://github.com/CrisAcalo/AutomatedQAmetrics) | Cálculo y gestión de métricas de calidad de software (ISO 25010 / 29110 / 9001) | `FastAPI` · `React` · `PostgreSQL` |
+
+### En laboratorio *(privados / locales)*
+
+| Proyecto | Qué es | Stack |
+| :--- | :--- | :--- |
+| **Verba** | App de escritorio local-first para grabar reuniones, transcribir con `whisper.cpp` y resumir | `Tauri v2` · `Rust` · `Vue 3` · `SQLite` |
+| **Mori** | App para parejas con bosque compartido, widgets nativos, cápsulas de voz y pixel art | `Kotlin KMP` · `Glance` · `Supabase` · `R2` |
+| **Menta** | Finanzas personales 100% offline con cuentas, presupuestos, recurrencias y respaldo JSON/CSV | `Kotlin` · `Jetpack Compose` |
+| **Procedural // Studio** | Estudio de música algorítmica (6 géneros), piano roll, export WAV/MIDI/stems y video, sin IA | `Svelte 5` · `Web Audio` · `Canvas` |
+| **QuantTrading** | Bot cuantitativo 24/7 con motor de riesgo, reconciliación offline y auditoría multi-LLM | `FastAPI` · `CCXT` · `React 19` |
+| **ViralRadar + ViralCraft** | Radar diario en Go y motor de videos explicativos, shorts y carruseles con métricas de redes | `Go` · `FastAPI` · `Nuxt 3` · `Remotion` |
 
 ## Stack
 
@@ -51,11 +57,4 @@ Fuera de horario armo herramientas y experimentos propios: agentes de código, t
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CrisAcalo/CrisAcalo/output/github-snake.svg" />
     <img alt="Gráfico de contribuciones" src="https://raw.githubusercontent.com/CrisAcalo/CrisAcalo/output/github-snake-dark.svg" />
   </picture>
-</div>
-
-<br />
-
-<div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=CrisAcalo&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=c084fc&icon_color=d946ef&text_color=c9d1d9&border_color=21262d" alt="Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CrisAcalo&layout=compact&hide=rich%20text%20format&bg_color=0d1117&title_color=c084fc&text_color=c9d1d9&border_color=21262d" alt="Lenguajes" />
 </div>
