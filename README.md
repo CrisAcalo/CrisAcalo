@@ -30,6 +30,17 @@ Fuera de horario armo herramientas y experimentos propios: agentes de código, t
 | [**ExamenComplexivo**](https://github.com/CrisAcalo/ExamenComplexivo) | Gestión de estudiantes, tribunales, rúbricas, notas y actas PDF | `Laravel 9` · `MySQL` · `Docker` · `Gotenberg` |
 | [**AutomatedQAmetrics**](https://github.com/CrisAcalo/AutomatedQAmetrics) | Cálculo y gestión de métricas de calidad de software (ISO 25010 / 29110 / 9001) | `FastAPI` · `React` · `PostgreSQL` |
 
+### Empresariales
+
+| Organización | Qué construí | Stack |
+| :--- | :--- | :--- |
+| **Evaluar** *(actual)* | Módulo de evaluación de desempeño 360°: gestión organizacional, importación de nómina, campos personalizados con workers, ciclos con dashboards de resultados, facturación de planes y generación serverless de informes PDF/ZIP | `Go` · `Nuxt` · `Next.js` · `NestJS` · `PostgreSQL` · `AWS` |
+| **ECLIPTTICA** | Motor de agentes IA en WhatsApp con Google Calendar, análisis multimodal de Reels, prospección comercial y bots en n8n sobre CRM SaaS | `TypeScript` · `Node.js` · `React` · `PostgreSQL` · `FFmpeg` · `n8n` |
+| **Banco CODESARROLLO** | Control de duplicidad y reconciliación en transferencias interbancarias, flujo de tarjetas de débito jurídicas y reportes RDLC en canales digitales y Core Bancario | `C#` · `.NET` · `Angular` · `SQL Server` · `IBM DB2` |
+| **COAC UNIBLOCK** | Recaudación eléctrica SOAP/XML certificada ante CISNERGIA (SAP), rediseño del sistema de cheques (+15k registros migrados), provisiones de cartera, mora y CMS | `PHP` · `Laravel` · `Livewire` · `MySQL` · `SOAP/XML` · `Docker` |
+
+<sub>*Proyectos desarrollados en entornos corporativos bajo acuerdos de confidencialidad; los repositorios son privados y se describen únicamente a nivel funcional y técnico.*</sub>
+
 ### En laboratorio *(privados / locales)*
 
 | Proyecto | Qué es | Stack |
